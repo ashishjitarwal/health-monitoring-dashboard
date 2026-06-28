@@ -181,7 +181,7 @@ health-monitoring-system/
 ## Clone
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/health-monitoring-system.git
+git clone https://github.com/ashishjitarwal/health-monitoring-system.git
 cd health-monitoring-system
 ```
 
